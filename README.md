@@ -1,17 +1,8 @@
-# Part 11: শূন্য থেকে ড্রোন ও আকাশে ওড়ার বিজ্ঞান (Drones From Zero)
+# Part 11: Drones & Aerodynamics (Zero to Mastery)
 
-> **একদম সহজ কথায়:** চারটি ছোট্ট পাখা বাতাসকে নিচে ঠেলে দিয়ে কীভাবে একটি ড্রোনকে আকাশে স্থির করে ভাসিয়ে রাখে? এখানে আমরা একদম সহজ ভাষায় পাখার বাতাস (`Aerodynamics`), ড্রোনের মস্তিষ্ক (`Flight Controller`), `ESP` ও রিমোট কন্ট্রোল থেকে শুরু করে নিজে হাতে একটি ড্রোন বানানো শিখব।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোন কীভাবে ওড়ে, এর প্রতিটি যন্ত্রাংশ (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`) এবং অ্যারোডাইনামিক্স শেখার ওপেন-সোর্স কারিকুলাম।
 
-## প্রকাশিত অধ্যায়সমূহ
-1. [Lesson 01: ড্রোন কীভাবে আকাশে ওড়ে ও উল্টে না পড়ে স্থির থাকে](./01-how-things-fly/lesson-01-how-drones-fly-and-stay-balanced.md) | [Audio / Read-Aloud Script](./01-how-things-fly/lesson-01-audio-script.txt)
+## লেসন তালিকা (Lessons)
 
-## এখানে ধাপে ধাপে যা শিখবে
-* `01-how-things-fly/` — পাখি, ঘুড়ি আর ড্রোনের পাখা বাতাসে কীভাবে ভাসে
-* `02-drone-parts-simple/` — ফ্রেম, `BLDC` মোটর, প্রপেলার, ESC ও ব্যাটারি চেনার সহজ গাইড
-* `03-flight-control-balance/` — বাতাস বইলেও ড্রোন উল্টে না পড়ে সোজা থাকে কীভাবে (`PID` ও Gyro)
-* `04-build-your-own-drone/` — কম খরচে নিরাপদে নিজের প্রথম ড্রোন বানানো ও ওড়ানো
-
-## নেভিগেশন
-| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
-| :--- | :--- | :--- |
-| [Part-10-Robotics-Mechanics-Control](https://github.com/MahediIslamNadim/Part-10-Robotics-Mechanics-Control) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-12-Programming-and-Algorithms](https://github.com/MahediIslamNadim/Part-12-Programming-and-Algorithms) |
+- **Lesson 01:** [ড্রোন কীভাবে ওড়ে এবং বাতাসে ভারসাম্য ধরে রাখে?](01-how-things-fly/lesson-01-how-drones-fly-and-stay-balanced.md) | [অডিও স্ক্রিপ্ট](01-how-things-fly/lesson-01-audio-script.txt)
+- **Lesson 02:** [ড্রোনের অঙ্গ-প্রত্যঙ্গ — Frame, BLDC, ESC, ESP ও LiPo Battery](02-drone-parts-simple/lesson-02-drone-parts-frame-bldc-esc-esp-battery.md) | [অডিও স্ক্রিপ্ট](02-drone-parts-simple/lesson-02-audio-script.txt)
