@@ -1,9 +1,10 @@
 # Part 11: Drones & Aerodynamics (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`) এবং `Roll, Pitch, Yaw, IMU & Flight Controller` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU` এবং `C-Rating & Flight Time` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [ড্রোন কীভাবে ওড়ে ও ভারসাম্য রাখে](01-how-things-fly/lesson-01-how-drones-fly-and-stay-balanced.md) | [অডিও স্ক্রিপ্ট](01-how-things-fly/lesson-01-audio-script.txt)
 - **Lesson 02:** [ড্রোনের অঙ্গ-প্রত্যঙ্গ (Frame, BLDC, ESC, ESP, LiPo)](02-drone-parts-simple/lesson-02-drone-parts-frame-bldc-esc-esp-battery.md) | [অডিও স্ক্রিপ্ট](02-drone-parts-simple/lesson-02-audio-script.txt)
 - **Lesson 03:** [ড্রোন কীভাবে সামনে-পেছনে ও ডানে-বামে ঘোরে? — Roll, Pitch, Yaw, IMU ও Flight Controller](03-flight-control-and-stability/lesson-03-roll-pitch-yaw-imu-and-flight-controller.md) | [অডিও স্ক্রিপ্ট](03-flight-control-and-stability/lesson-03-audio-script.txt)
+- **Lesson 04:** [LiPo Battery, C-Rating, Propeller Pitch ও Flight Time](04-batteries-propellers-and-flight-time/lesson-04-lipo-batteries-c-rating-propellers-and-flight-time.md) | [অডিও স্ক্রিপ্ট](04-batteries-propellers-and-flight-time/lesson-04-audio-script.txt)
