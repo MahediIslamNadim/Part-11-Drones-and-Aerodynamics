@@ -1,6 +1,6 @@
 # Part 11: Drones & Aerodynamics (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, এবং `Fixed-Wing & VTOL` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, `Fixed-Wing & VTOL`, এবং `PID Tuning & Vibration Control` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [LiPo Battery, C-Rating, Propeller Pitch ও Flight Time](04-batteries-propellers-and-flight-time/lesson-04-lipo-batteries-c-rating-propellers-and-flight-time.md) | [অডিও স্ক্রিপ্ট](04-batteries-propellers-and-flight-time/lesson-04-audio-script.txt)
 - **Lesson 05:** [RC Radio, Telemetry, GPS Return-to-Home (RTH) ও Failsafe](05-radio-telemetry-and-failsafes/lesson-05-rc-radio-telemetry-gps-rth-and-failsafes.md) | [অডিও স্ক্রিপ্ট](05-radio-telemetry-and-failsafes/lesson-05-audio-script.txt)
 - **Lesson 06:** [Quadcopter, Fixed-Wing ও VTOL ড্রোন](06-fixed-wing-and-vtol/lesson-06-quadcopter-vs-fixed-wing-vtol-and-aerodynamics-lift.md) | [অডিও স্ক্রিপ্ট](06-fixed-wing-and-vtol/lesson-06-audio-script.txt)
+- **Lesson 07:** [Drone PID Tuning, Vibration Damping ও Propeller Balancing](07-pid-tuning-and-vibration-control/lesson-07-drone-pid-tuning-vibration-damping-and-prop-balancing.md) | [অডিও স্ক্রিপ্ট](07-pid-tuning-and-vibration-control/lesson-07-audio-script.txt)
