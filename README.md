@@ -1,6 +1,6 @@
 # Part 11: Drones & Aerodynamics (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, `Fixed-Wing & VTOL`, `PID Tuning & Vibration Control`, এবং `Autonomous Waypoint Missions, MAVLink & Drone Safety Laws` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, `Fixed-Wing & VTOL`, `PID Tuning & Vibration Control`, `Autonomous Waypoint Missions, MAVLink & Drone Safety Laws`, এবং `FPV Video Links, Antennas, Payload Sizing & কৃষি স্প্রে ড্রোন` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [Quadcopter, Fixed-Wing ও VTOL ড্রোন](06-fixed-wing-and-vtol/lesson-06-quadcopter-vs-fixed-wing-vtol-and-aerodynamics-lift.md) | [অডিও স্ক্রিপ্ট](06-fixed-wing-and-vtol/lesson-06-audio-script.txt)
 - **Lesson 07:** [Drone PID Tuning, Vibration Damping ও Propeller Balancing](07-pid-tuning-and-vibration-control/lesson-07-drone-pid-tuning-vibration-damping-and-prop-balancing.md) | [অডিও স্ক্রিপ্ট](07-pid-tuning-and-vibration-control/lesson-07-audio-script.txt)
 - **Lesson 08:** [Autonomous Waypoint Missions, MAVLink, ArduPilot ও ড্রোন নিরাপত্তা আইন](08-autonomous-missions-and-drone-laws/lesson-08-waypoint-missions-mavlink-ardupilot-and-drone-safety-laws.md) | [অডিও স্ক্রিপ্ট](08-autonomous-missions-and-drone-laws/lesson-08-audio-script.txt)
+- **Lesson 09:** [FPV Video Links, Antennas, Payload Sizing ও কৃষি স্প্রে ড্রোন](09-fpv-digital-video-and-heavy-lift/lesson-09-fpv-video-links-antennas-payload-sizing-and-agri-drones.md) | [অডিও স্ক্রিপ্ট](09-fpv-digital-video-and-heavy-lift/lesson-09-audio-script.txt)
