@@ -1,6 +1,6 @@
 # Part 11: Drones & Aerodynamics (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, `Fixed-Wing & VTOL`, `PID Tuning & Vibration Control`, `Autonomous Waypoint Missions, MAVLink & Drone Safety Laws`, `FPV Video Links, Antennas, Payload Sizing & কৃষি স্প্রে ড্রোন`, `DIY ESP Mini-Drone Flight Controller ও 250 Hz PID Loop`, এবং `GPS-Denied Flight, Optical Flow, Barometer Fusion & Drone Swarms` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় ড্রোনের উড্ডয়ন বিজ্ঞান, পার্টস (`Frame`, `BLDC`, `ESC`, `ESP`, `LiPo`), `Roll/Pitch/Yaw`, `IMU`, `C-Rating`, `RC Radio & Failsafes`, `Fixed-Wing & VTOL`, `PID Tuning & Vibration Control`, `Autonomous Waypoint Missions, MAVLink & Drone Safety Laws`, `FPV Video Links, Antennas, Payload Sizing & কৃষি স্প্রে ড্রোন`, `DIY ESP Mini-Drone Flight Controller ও 250 Hz PID Loop`, `GPS-Denied Flight, Optical Flow, Barometer Fusion & Drone Swarms`, এবং `BVLOS, Drone Photogrammetry, 3D Mapping & NDVI` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [FPV Video Links, Antennas, Payload Sizing ও কৃষি স্প্রে ড্রোন](09-fpv-digital-video-and-heavy-lift/lesson-09-fpv-video-links-antennas-payload-sizing-and-agri-drones.md) | [অডিও স্ক্রিপ্ট](09-fpv-digital-video-and-heavy-lift/lesson-09-audio-script.txt)
 - **Lesson 10:** [নিজের ESP Mini-Drone Flight Controller ও 250 Hz PID কন্ট্রোল লুপ ডিজাইন](10-esp-flight-controller-and-telemetry/lesson-10-building-your-own-esp-mini-drone-firmware-and-pid-loop.md) | [অডিও স্ক্রিপ্ট](10-esp-flight-controller-and-telemetry/lesson-10-audio-script.txt)
 - **Lesson 11:** [GPS-Denied Flight, Optical Flow, Barometer Fusion ও Drone Swarms — জিপিএস ছাড়া ঘরের ভেতর ড্রোন ওড়ে ও ঝাঁক বেঁধে কাজ করে কীভাবে?](11-swarm-drones-optical-flow-and-gps-denied-flight/lesson-11-gps-denied-flight-optical-flow-barometer-and-drone-swarms.md) | [অডিও স্ক্রিপ্ট](11-swarm-drones-optical-flow-and-gps-denied-flight/lesson-11-audio-script.txt)
+- **Lesson 12:** [BVLOS, Drone Photogrammetry, 3D Mapping ও NDVI — ড্রোন দিয়ে কীভাবে পুরো এলাকার 3D ম্যাপ ও ফসলের স্বাস্থ্য মাপা হয়?](12-long-range-bvlos-mapping-and-photogrammetry/lesson-12-bvlos-drone-photogrammetry-3d-mapping-and-ndvi.md) | [অডিও স্ক্রিপ্ট](12-long-range-bvlos-mapping-and-photogrammetry/lesson-12-audio-script.txt)
